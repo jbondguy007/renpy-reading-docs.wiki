@@ -34,19 +34,19 @@ The style property may either be specific to this statement, or shared across mu
 
 ![Examples](https://i.imgur.com/b3AMZed.png)
 
-Lastly, most User Interface Statements will include an example at the bottom. This should be used as a reference, but more often than not, it only demonstrate a simple, limited usage of the specific statement. Many statements will have various uses which are vastly different from one another, for example this example of a bar uses `Preference()` as its value, but a bar could use a `range` and `value` instead.
+Lastly, most User Interface Statements will include an example at the bottom. This can be used as a quick reference, but typically it will only demonstrate a simple, limited usage of the specific statement. Many statements will have multiple uses which are vastly different from one another. This example of a bar uses `Preference()` as its value, but a bar could use a `range` and `value` instead.
 
-## Navigating the Imaginary Navigation "Tree"
+## Navigating the Documentation
 
-The screen language documentation can be visualized as a "tree", a bit like when you navigate through directories on a computer.
-
-First you locate the desired `User Interface Statement`. Then, you explore its statement-specific `Properties`, before scrolling down to the bullet list which will allow you to navigate to the `Common`, `Position`, or `Style` properties, which are in a different section, or page of the documentation (for example, the [Style Properties](https://www.renpy.org/doc/html/style_properties.html) category has its own page).
+The screen language documentation can be visualized as a "tree", a bit like when you navigate through directories on a computer. Let's use the `Bar` statement documentation as an example.
 
 * [User Interface Statement (Bar)](https://www.renpy.org/doc/html/screens.html#bar)
     * *Properties*
         * [Common Properties](https://www.renpy.org/doc/html/screens.html#common-properties)
         * [Position Style Properties](https://www.renpy.org/doc/html/style_properties.html#position-style-properties)
         * [Bar Style Properties](https://www.renpy.org/doc/html/style_properties.html#bar-style-properties)
+
+First you locate the desired `User Interface Statement`. Then, you explore its statement-specific `Properties`, before scrolling down to the bullet list which will allow you to navigate to the `Common`, `Position`, or `Style` properties, which are in a different section, or page of the documentation (for example, the [Style Properties](https://www.renpy.org/doc/html/style_properties.html) category has its own page).
 
 It should be noted that while we are referencing to the documentation as a "tree", your screen code will not follow this pattern. Your code should be formatted to have the `User Interface Statement` and then all its properties, regardless if they are the statement, common, position or style properties, will be treated the same.
 
@@ -83,15 +83,24 @@ Using this as a reference, let's make a bar, and give it at least one of each pr
 
 ```py
 screen example():
+
     # The User Interface Statement
     bar:
+
         # Statement Properties
         value 0
         range 10
+
         # Common Property
         style "my_awesome_bar_style"
+
         # Position Style Property
         xpos 500
+
         # Bar Style Property
         bar_vertical True
 ```
+
+## Conclusion
+
+And there you have it - you should now be a bit more familiar with how to read the screen language documentation. Equipped with newly acquired knowledge, go forth and create!
